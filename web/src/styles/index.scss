@@ -1,0 +1,33 @@
+@use './variables' as vars;
+@use './reset';
+
+:root {
+  font:
+    16px system-ui,
+    'Microsoft YaHei',
+    sans-serif;
+  color: #192f2c;
+  --green: #{vars.$green};
+  --muted: #{vars.$muted};
+}
+button,
+a {
+  cursor: pointer;
+  color: var(--green);
+  background: none;
+  border: none;
+  text-decoration: none;
+  font-weight: 600;
+}
+button:hover,
+a:hover {
+  filter: brightness(0.82);
+}
+p,
+small {
+  color: var(--muted);
+}
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "react-lab-docs",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^18.0.0 || >=20.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/check-node.cjs && vitepress dev",
+    "build": "node scripts/check-node.cjs && vitepress build",
+    "preview": "node scripts/check-node.cjs && vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,28 @@
+@use '../styles/variables' as vars;
+
+.workspace {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 100dvh;
+  background: #f4f8f7;
+}
+.workspace aside {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e5eeec;
+}
+.workspace nav a {
+  display: block;
+  background: #def6ef;
+  padding: 12px;
+  border-radius: 9px;
+  margin-top: 40px;
+}
+@media (max-width: vars.$mobile) {
+  .workspace {
+    display: block;
+  }
+  .workspace nav {
+    display: none;
+  }
+}

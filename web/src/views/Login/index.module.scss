@@ -1,0 +1,173 @@
+@use '../../styles/variables' as vars;
+
+.login {
+  display: grid;
+  grid-template-columns: 48% 1fr;
+  min-height: 100dvh;
+}
+.intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6vh 5vw 9vh;
+  background:
+    radial-gradient(#c7e5d9 1px, transparent 1px) 0 0/22px 22px,
+    linear-gradient(145deg, #edf9f4, #c9f1e4);
+  overflow: hidden;
+}
+.intro > div:last-child {
+  text-align: center;
+}
+.intro h2 {
+  font-size: clamp(24px, 2.2vw, 40px);
+  margin-bottom: 12px;
+}
+.art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin: 65px auto;
+  width: 300px;
+  height: 290px;
+}
+.orbit {
+  position: absolute;
+  width: 395px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #90d7bf;
+  background: #b1ead766;
+  box-shadow: 0 0 0 32px #fff3;
+}
+.paper {
+  width: 280px;
+  background: white;
+  padding: 29px;
+  border-radius: 22px;
+  transform: rotate(-7deg);
+  box-shadow:
+    12px 16px #82ceb7,
+    0 30px 55px #16594429;
+}
+.paper small {
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--green);
+}
+.paper b {
+  display: block;
+  font-size: 23px;
+  margin: 6px 0 16px;
+}
+.paper p {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  padding: 12px 0;
+  border-top: 1px solid #edf2ef;
+}
+.paper span {
+  display: grid;
+  place-items: center;
+  background: #d4f5e8;
+  color: var(--green);
+  border-radius: 6px;
+  width: 21px;
+  height: 21px;
+}
+.paper p:last-child span {
+  background: white;
+  border: 2px solid #cbdcd5;
+}
+.badge {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  right: -16px;
+  top: -15px;
+  width: 75px;
+  height: 75px;
+  border-radius: 24px;
+  transform: rotate(12deg);
+  background: #ffcf65;
+  color: #453511;
+  font-size: 44px;
+  box-shadow: 0 10px 20px #755c1422;
+}
+.panel {
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  min-height: 100dvh;
+}
+.login form {
+  width: min(100%, 380px);
+}
+.login .mobileBrand {
+  display: none;
+}
+.login form p {
+  margin-bottom: 38px;
+}
+.login label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 22px 0 9px;
+}
+.login input {
+  width: 100%;
+  border: 1px solid #d2dedb;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+}
+.login input:focus {
+  outline: 3px solid #cdf4e8;
+  border-color: var(--green);
+}
+.password {
+  position: relative;
+}
+.password input {
+  padding-right: 66px;
+}
+.password button {
+  position: absolute;
+  inset: 0 8px 0 auto;
+  font-size: 14px;
+}
+.primary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background: var(--green);
+  color: white;
+  border-radius: 10px;
+  width: 100%;
+  height: 50px;
+  margin: 32px 0 20px;
+}
+.primary span {
+  font-size: 21px;
+}
+.login form small {
+  display: block;
+  text-align: center;
+  font-size: 13px;
+}
+@media (max-width: vars.$mobile) {
+  .intro {
+    display: none;
+  }
+  .login {
+    display: block;
+  }
+  .login .mobileBrand {
+    display: flex;
+    margin-bottom: 48px;
+  }
+}

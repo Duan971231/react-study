@@ -1,0 +1,4 @@
+node_modules/
+.yarn-cache/
+.vitepress/cache/
+.vitepress/dist/
