@@ -36,3 +36,13 @@ import * as dayjs from 'dayjs'
 dayjs().format()
 
 ```
+
+## json-server
+
+用于快速mock一个 REST API 服务器，让开发者能够专注于前端开发，同时轻松模拟后端 API，提高了开发效率和测试的准确性。
+
+(https://rtool.cn/jsonserver/docs/introduction)[json-server 中文官网]
+
+## Redux DevTools 浏览器插件
+
+调试工具
